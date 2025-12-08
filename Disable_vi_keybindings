@@ -1,0 +1,17 @@
+# --- Disable all vi keybindings completely ---
+bindkey -e                       # force emacs mode
+bindkey -r "^[OC"                # remove vi-forward-char bindings
+bindkey -r "^[OD"                # remove vi-backward-char bindings
+bindkey -r "^W"                  # vi-backward-kill-word
+bindkey -r "^?"                  # vi delete-char override
+
+# --- Restore standard navigation keys ---
+bindkey "^[[3~" delete-char
+bindkey "^[[2~" overwrite-mode
+bindkey "^[[5~" up-line-or-history
+bindkey "^[[6~" down-line-or-history
+bindkey "^[[H" beginning-of-line
+bindkey "^[[F" end-of-line
+bindkey "^[[1;5D" backward-word    # Ctrl+Left
+bindkey "^[[1;5C" forward-word     # Ctrl+Right
+bindkey '^?' backward-delete-char
